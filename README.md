@@ -2,26 +2,63 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/forma-logo-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/forma-logo-light.svg">
-    <img src="assets/forma-logo-dark.svg" alt="Forma — Stepped Square logo and wordmark" width="560">
+    <img src="assets/forma-logo-dark.svg" alt="Forma — Stepped Square mark and wordmark" width="460">
   </picture>
 </p>
 
+<h1 align="center">Ethan Huang</h1>
+
 <p align="center">
-  I'm <strong>Ethan</strong>, founder of <strong>Forma</strong> — apps and games for productivity.
+  <sub>FOUNDER OF FORMA &nbsp;·&nbsp; APPS AND GAMES FOR PRODUCTIVITY</sub>
 </p>
+
+<p align="center">
+  Calm, local-first tools that help you think, write and get things done.
+</p>
+
+---
 
 ## About
 
-At Forma I design and build the products end to end, from the first sketch to shipping. The goal is simple: quiet, local-first tools that stay out of your way and help you think, write and get things done.
+Forma is my company. Forma makes apps and games for productivity: tools that help people think, write, plan and get things done.
 
-## Stack
+I like software that is calm and minimal. It should work offline first, keep your data on your machine, and stay out of your way.
 
-TypeScript · Next.js · React · Tailwind CSS · Three.js · Python · Gemini
+I build with AI coding tools. They help me move from an idea to a working product fast, so I can spend my time on how the product feels and what it does.
+
+---
+
+## Focus
+
+- **Notes and to-do tools** — quiet workspaces for writing, planning and daily tasks.
+- **Finance tools** — clear dashboards and calculators for tracking money and margins.
+- **3D and learning projects** — interactive experiments that make hard ideas easier to see.
+
+---
+
+## Toolkit
+
+| Area | Tools |
+| :--- | :--- |
+| Languages | TypeScript · Python |
+| Web | React · Next.js · Tailwind CSS |
+| 3D | Three.js |
+| AI | Google Gemini |
+
+---
+
+## How I build
+
+- **Calm by default** — fewer buttons, quiet surfaces, no noise.
+- **Local first** — your data stays on your machine and works offline.
+- **Ship, then refine** — small releases, real use, then make it better.
+
+---
 
 ## Contact
 
-[GitHub — @ethanhuangai](https://github.com/ethanhuangai)
+Have a question or an idea? Find me on [GitHub](https://github.com/ethanhuangai).
 
-## License
-
-MIT. See [LICENSE](LICENSE).
+<p align="center">
+  <sub><a href="LICENSE">MIT licensed</a> · © 2026 Ethan Huang</sub>
+</p>
