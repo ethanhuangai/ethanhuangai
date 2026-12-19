@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Forma">
+  <title>Forma</title>
+  <rect width="1600" height="900" fill="#F5F6F7"/>
+  <g transform="translate(35 45)">
+    <path fill="#0F1115" d="M 262 270 H 400 L 550 420 V 558 A 72 72 0 0 1 478 630 H 262 A 72 72 0 0 1 190 558 V 342 A 72 72 0 0 1 262 270 Z"/>
+    <rect x="521" y="180" width="104" height="104" rx="18" fill="#5B7CFA" transform="rotate(45 573 232)"/>
+    <g fill="none" stroke="#0F1115" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 690 520 V 415 C 690 366 710 350 734 350"/>
+      <path d="M 662 400 H 738"/>
+      <circle cx="820" cy="455" r="54"/>
+      <path d="M 925 520 V 402"/>
+      <path d="M 925 448 C 925 410 945 390 978 390"/>
+      <path d="M 1020 520 V 400"/>
+      <path d="M 1020 452 C 1020 412 1042 390 1064 390 C 1088 390 1105 410 1105 448 V 520"/>
+      <path d="M 1105 452 C 1105 412 1127 390 1149 390 C 1173 390 1190 410 1190 448 V 520"/>
+      <circle cx="1275" cy="455" r="54"/>
+      <path d="M 1329 390 V 520"/>
+    </g>
+  </g>
+</svg>
