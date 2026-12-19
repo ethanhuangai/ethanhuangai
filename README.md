@@ -9,7 +9,7 @@
 <h1 align="center">Ethan Huang</h1>
 
 <p align="center">
-  <sub>FOUNDER OF FORMA &nbsp;·&nbsp; PRODUCTIVITY TOOLS</sub>
+  <sub>CEO &amp; FOUNDER OF FORMA &nbsp;·&nbsp; PRODUCTIVITY TOOLS</sub>
 </p>
 
 <p align="center">
