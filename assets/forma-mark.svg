@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Forma mark">
-  <title>Forma</title>
-  <rect width="128" height="128" rx="28" fill="#0F1115"/>
-  <g transform="translate(64 66) scale(0.235) translate(-225 -218)">
-    <path fill="#F5F6F7" d="M 98 116 H 232 L 328 212 V 346 A 58 58 0 0 1 270 404 H 98 A 58 58 0 0 1 40 346 V 174 A 58 58 0 0 1 98 116 Z"/>
-    <rect x="309" y="51" width="84" height="84" rx="16" fill="#5B7CFA" transform="rotate(45 351 93)"/>
-  </g>
-</svg>

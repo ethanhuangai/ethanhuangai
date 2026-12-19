@@ -2,36 +2,25 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/forma-logo-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/forma-logo-light.svg">
-    <img src="assets/forma-logo-dark.svg" alt="Forma — stepped square mark and wordmark" width="560">
+    <img src="assets/forma-logo-dark.svg" alt="Forma — Stepped Square logo and wordmark" width="560">
   </picture>
 </p>
 
 <p align="center">
-  I'm <strong>Ethan</strong>, founder of <strong>Forma</strong> — apps and games for productivity.<br>
-  I build calm, local-first tools for thinking, writing and getting things done.
+  I'm <strong>Ethan</strong>, founder of <strong>Forma</strong> — apps and games for productivity.
 </p>
 
-## Featured products
+## About
 
-| <img src="assets/folio-mark.svg" width="48" alt="Folio mark"> | <img src="assets/nodus-logo.png" width="48" alt="Nodus logo"> | |
-| :---: | :---: | :---: |
-| **Folio**<br>A quiet, local-first notes and to-do workspace with four looks and an AI helper. | **Nodus**<br>A 3D second brain: capture a thought, see it as a neuron, orbit it and question your memories. | **LedgerLab**<br>Finance and accounting tools built for clarity. |
-
-<p align="center">
-  <sub>Folio and Nodus are Forma products in private repositories.</sub>
-</p>
+At Forma I design and build the products end to end, from the first sketch to shipping. The goal is simple: quiet, local-first tools that stay out of your way and help you think, write and get things done.
 
 ## Stack
 
-<p align="center">
-  TypeScript · Next.js · React · Tailwind CSS · Three.js · Python · Gemini
-</p>
+TypeScript · Next.js · React · Tailwind CSS · Three.js · Python · Gemini
 
 ## Contact
 
-<p align="center">
-  <a href="https://github.com/ethanhuangai">GitHub</a>
-</p>
+[GitHub — @ethanhuangai](https://github.com/ethanhuangai)
 
 ## License
 
