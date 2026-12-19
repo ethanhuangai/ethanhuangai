@@ -9,7 +9,7 @@
 <h1 align="center">Ethan Huang</h1>
 
 <p align="center">
-  <sub>FOUNDER OF FORMA &nbsp;·&nbsp; APPS AND GAMES FOR PRODUCTIVITY</sub>
+  <sub>FOUNDER OF FORMA &nbsp;·&nbsp; PRODUCTIVITY TOOLS</sub>
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 ## About
 
-Forma is my company. Forma makes apps and games for productivity: tools that help people think, write, plan and get things done.
+Forma is my company. Forma builds productivity tools that help people think, write, plan and get things done.
 
 I like software that is calm and minimal. It should work offline first, keep your data on your machine, and stay out of your way.
 
@@ -31,7 +31,6 @@ I build with AI coding tools. They help me move from an idea to a working produc
 ## Focus
 
 - **Notes and to-do tools** — quiet workspaces for writing, planning and daily tasks.
-- **Finance tools** — clear dashboards and calculators for tracking money and margins.
 - **3D and learning projects** — interactive experiments that make hard ideas easier to see.
 
 ---
