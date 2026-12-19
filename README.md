@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/forma-logo-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/forma-logo-light.svg">
-    <img src="assets/forma-logo-dark.svg" alt="Forma — Stepped Square mark and wordmark" width="460">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/forma-logo-cool-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/forma-logo-cool-light.svg">
+    <img src="assets/forma-logo-cool-dark.svg" alt="Forma — Stepped Square mark and wordmark" width="460">
   </picture>
 </p>
 
@@ -42,7 +42,7 @@ I build with AI coding tools. They help me move from an idea to a working produc
 | Languages | TypeScript · Python |
 | Web | React · Next.js · Tailwind CSS |
 | 3D | Three.js |
-| AI | Google Gemini |
+| AI | Google Gemini · Freebuff · Claude |
 
 ---
 
