@@ -54,6 +54,18 @@ I build with AI coding tools. They help me move from an idea to a working produc
 
 ---
 
+## Mascot
+
+<p align="center">
+  <img src="assets/mascot/forma-mascot-wave.svg" alt="Forma mascot waving" width="112">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/mascot/forma-mascot-think.svg" alt="Forma mascot thinking" width="112">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/mascot/forma-mascot-sleep.svg" alt="Forma mascot sleeping" width="112">
+</p>
+
+---
+
 ## Contact
 
 Have a question or an idea? Find me on [GitHub](https://github.com/ethanhuangai).
