@@ -13,6 +13,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/mascot/forma-mascot.gif" alt="Forma mascot" width="96">
+</p>
+
+<p align="center">
   Calm, local-first tools that help you think, write and get things done.
 </p>
 
@@ -51,18 +55,6 @@ I build with AI coding tools. They help me move from an idea to a working produc
 - **Calm by default** — fewer buttons, quiet surfaces, no noise.
 - **Local first** — your data stays on your machine and works offline.
 - **Ship, then refine** — small releases, real use, then make it better.
-
----
-
-## Mascot
-
-<p align="center">
-  <img src="assets/mascot/forma-mascot-wave.svg" alt="Forma mascot waving" width="112">
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="assets/mascot/forma-mascot-think.svg" alt="Forma mascot thinking" width="112">
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="assets/mascot/forma-mascot-sleep.svg" alt="Forma mascot sleeping" width="112">
-</p>
 
 ---
 
