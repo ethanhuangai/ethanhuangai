@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-<h1 align="center"><img src="assets/mascot/forma-mascot-wave-trim.svg" alt="Forma mascot" height="20"> Ethan Huang</h1>
+<h1 align="center"><img src="assets/mascot/forma-mascot-anim.gif" alt="Forma mascot" width="36" height="27"> Ethan Huang</h1>
 
 <p align="center">
   <sub>CEO &amp; FOUNDER OF FORMA &nbsp;·&nbsp; PRODUCTIVITY TOOLS</sub>
